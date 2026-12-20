@@ -6,7 +6,7 @@ import sharp from 'sharp'
 import crypto from 'crypto'
 
 const rl = readline.createInterface({ input: process.stdin, output: process.stdout })
-const ask = q => new Promise(r => rl.question(q, r))
+const ask = q => Promise.resolve(process.env.NUMERO_BOT)
 const pick = a => a[Math.floor(Math.random() * a.length)]
 const rand = (min, max) => min + Math.floor(Math.random() * (max - min + 1))
 const tag = id => '@' + id.split('@')[0]
