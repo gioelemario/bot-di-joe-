@@ -3,6 +3,8 @@ import pino from 'pino'
 import readline from 'readline'
 import fs from 'fs'
 import sharp from 'sharp'
+import http from 'http'
+http.createServer((req,res)=>res.end('ok')).listen(process.env.PORT||3000)
 import crypto from 'crypto'
 
 const rl = readline.createInterface({ input: process.stdin, output: process.stdout })
