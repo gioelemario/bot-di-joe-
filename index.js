@@ -69,7 +69,8 @@ async function start(){
 
   if(!sock.authState.creds.registered){
     const numero = await ask('Numero del bot con prefisso, es 39333xxxxxxx: ')
-    console.log('\n🔑 CODICE WHATSAPP:', await new Promise(r=>setTimeout(r,3000))
+    Promise(r=>setTimeout(r,3000))
+console.log('\n🔑 CODICE WHATSAPP:', await sock.requestPairingCode(numero))
                 
     console.log('WhatsApp > Dispositivi collegati > Collega con numero di telefono\n')
   }
